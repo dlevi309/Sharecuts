@@ -11,3 +11,11 @@
     return YES;
 }
 %end
+
+#pragma mark - progress banners
+
+%hook WFWorkflowRunRequest
+- (NSUInteger)presentationMode {
+    return 0;
+}
+%end
